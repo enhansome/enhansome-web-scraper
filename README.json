@@ -70,10 +70,10 @@
             "language": "Python",
             "license": "BSD-3-Clause",
             "last_commit": "2026-11-27T13:44:47Z",
-            "open_issues": 168,
+            "open_issues": 169,
             "owner": "scrapy",
             "repo": "scrapy",
-            "stars": 65669,
+            "stars": 65688,
             "topics": [
               "crawler",
               "crawling",
@@ -103,7 +103,7 @@
             "open_issues": 59,
             "owner": "adbar",
             "repo": "trafilatura",
-            "stars": 7249,
+            "stars": 7260,
             "topics": [
               "article-extractor",
               "corpus-builder",
@@ -201,7 +201,7 @@
             "open_issues": 0,
             "owner": "zenkdom",
             "repo": "parse-everything-global",
-            "stars": 44,
+            "stars": 39,
             "topics": [
               "akamai",
               "anti-bot",
@@ -322,11 +322,11 @@
             "id": 90796663,
             "language": "TypeScript",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-26T20:26:46Z",
-            "open_issues": 193,
+            "last_commit": "2026-11-29T03:03:47Z",
+            "open_issues": 201,
             "owner": "puppeteer",
             "repo": "puppeteer",
-            "stars": 95914,
+            "stars": 95918,
             "topics": [
               "automation",
               "chrome",
@@ -357,7 +357,7 @@
             "open_issues": 14,
             "owner": "ariya",
             "repo": "phantomjs",
-            "stars": 29405,
+            "stars": 29404,
             "topics": [
               "automation",
               "headless",
@@ -380,10 +380,10 @@
             "language": "JavaScript",
             "license": "NOASSERTION",
             "last_commit": "2026-11-26T01:13:48Z",
-            "open_issues": 241,
+            "open_issues": 242,
             "owner": "jsdom",
             "repo": "jsdom",
-            "stars": 21771,
+            "stars": 21770,
             "topics": [
               "dom-apis",
               "html",
@@ -714,7 +714,7 @@
             "open_issues": 498,
             "owner": "seanmonstar",
             "repo": "reqwest",
-            "stars": 11983,
+            "stars": 11995,
             "topics": [
               "http",
               "http-client",
@@ -752,7 +752,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T17:03:20.475Z",
+    "last_updated": "2026-11-29T17:03:10.870Z",
     "original_repository_info": {
       "archived": false,
       "description": "A collection of awesome web scaper, crawler.",
