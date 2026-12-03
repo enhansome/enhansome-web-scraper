@@ -19,7 +19,7 @@
             "open_issues": 188,
             "owner": "yasserg",
             "repo": "crawler4j",
-            "stars": 4617,
+            "stars": 4616,
             "topics": []
           },
           "first_seen": "2026-08-28T20:17:25.763Z"
@@ -69,11 +69,11 @@
             "id": 529502,
             "language": "Python",
             "license": "BSD-3-Clause",
-            "last_commit": "2026-12-01T19:28:49Z",
-            "open_issues": 174,
+            "last_commit": "2026-12-03T06:48:19Z",
+            "open_issues": 173,
             "owner": "scrapy",
             "repo": "scrapy",
-            "stars": 65735,
+            "stars": 65756,
             "topics": [
               "crawler",
               "crawling",
@@ -99,11 +99,11 @@
             "id": 180136168,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-27T14:46:44Z",
-            "open_issues": 63,
+            "last_commit": "2026-12-02T20:18:07Z",
+            "open_issues": 58,
             "owner": "adbar",
             "repo": "trafilatura",
-            "stars": 7275,
+            "stars": 7281,
             "topics": [
               "article-extractor",
               "corpus-builder",
@@ -197,11 +197,11 @@
             "id": 1446048318,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-28T16:38:33Z",
+            "last_commit": "2026-12-02T12:28:13Z",
             "open_issues": 0,
             "owner": "zenkdom",
             "repo": "parse-everything-global",
-            "stars": 41,
+            "stars": 46,
             "topics": [
               "akamai",
               "anti-bot",
@@ -249,7 +249,7 @@
             "open_issues": 137,
             "owner": "FriendsOfPHP",
             "repo": "Goutte",
-            "stars": 9163,
+            "stars": 9164,
             "topics": []
           },
           "first_seen": "2026-08-28T20:17:25.763Z"
@@ -322,11 +322,11 @@
             "id": 90796663,
             "language": "TypeScript",
             "license": "Apache-2.0",
-            "last_commit": "2026-12-01T23:32:13Z",
-            "open_issues": 184,
+            "last_commit": "2026-12-03T06:14:28Z",
+            "open_issues": 193,
             "owner": "puppeteer",
             "repo": "puppeteer",
-            "stars": 95933,
+            "stars": 95936,
             "topics": [
               "automation",
               "chrome",
@@ -383,7 +383,7 @@
             "open_issues": 241,
             "owner": "jsdom",
             "repo": "jsdom",
-            "stars": 21769,
+            "stars": 21771,
             "topics": [
               "dom-apis",
               "html",
@@ -434,7 +434,7 @@
             "language": "TypeScript",
             "license": "MIT",
             "last_commit": "2026-06-18T15:50:22Z",
-            "open_issues": 30,
+            "open_issues": 29,
             "owner": "bda-research",
             "repo": "node-crawler",
             "stars": 6795,
@@ -508,7 +508,7 @@
             "open_issues": 164,
             "owner": "laurentj",
             "repo": "slimerjs",
-            "stars": 2991,
+            "stars": 2992,
             "topics": [
               "casperjs",
               "firefox",
@@ -556,7 +556,7 @@
             "open_issues": 15,
             "owner": "github",
             "repo": "lightcrawler",
-            "stars": 1574,
+            "stars": 1575,
             "topics": [
               "chrome",
               "crawler",
@@ -581,7 +581,7 @@
             "open_issues": 15,
             "owner": "mikeal",
             "repo": "spider",
-            "stars": 719,
+            "stars": 718,
             "topics": []
           },
           "first_seen": "2026-08-28T20:17:25.763Z"
@@ -673,11 +673,11 @@
             "id": 1435259005,
             "language": "Go",
             "license": "Apache-2.0",
-            "last_commit": "2026-12-01T05:34:22Z",
-            "open_issues": 2,
+            "last_commit": "2026-12-02T18:38:14Z",
+            "open_issues": 3,
             "owner": "TulipFarm",
             "repo": "huntsman",
-            "stars": 16,
+            "stars": 15,
             "topics": [
               "crawler",
               "firecrawl",
@@ -711,10 +711,10 @@
             "language": "Rust",
             "license": "Apache-2.0",
             "last_commit": "2026-11-23T19:12:41Z",
-            "open_issues": 499,
+            "open_issues": 500,
             "owner": "seanmonstar",
             "repo": "reqwest",
-            "stars": 12009,
+            "stars": 12022,
             "topics": [
               "http",
               "http-client",
@@ -752,7 +752,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T05:59:06.098Z",
+    "last_updated": "2026-12-03T10:28:22.417Z",
     "original_repository_info": {
       "archived": false,
       "description": "A collection of awesome web scaper, crawler.",
